@@ -1,5 +1,7 @@
 # Shared project guidelines
 
+Repository-specific instructions take precedence when they conflict with the shared guidelines.
+
 ## Theme management
 
 - Support both light and dark themes consistently across the application.
